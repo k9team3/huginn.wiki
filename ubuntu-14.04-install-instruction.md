@@ -4,9 +4,6 @@ Install for Ubuntu 14.04
 -------------------
 sudo apt-get update
 
-install my sql download on http://dev.mysql.com/downloads/ 
----------------------------------------------------------
-sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev python-software-properties libffi-dev
 -------------------------------------------------
 
 -------------------------------------------------
@@ -33,6 +30,13 @@ source ~/.bash_profile
 rbenv install -v 2.2.3
 rbenv global 2.2.3
 -----------------------------------------------
+
+sudo apt-get install mysql-server mysql-client libmysqlclient-dev
+
+gem install mysql2
+
+
+
 -----------------
 Then, after restarting the shell
 
