@@ -49,11 +49,11 @@ sudo adduser huginn
 su huginn
 --------------
 -------------- The actual install of huginn----------------------------------------------------------------------
-git clone git@github.com:cantino/huginn.git
+git clone https://github.com/cantino/huginn
 
 cd huginn
  
-sudo aptitude install libmysqlclient-dev # Required for gem mysql2
+sudo apt-get install libmysqlclient-dev # Required for gem mysql2
  
 gem install 
 rake bundle # Reply No if rake is conflicting with an existing version.
