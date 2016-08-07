@@ -29,7 +29,7 @@ As the user that will be using Ruby, install it with these commands:
     rbenv global 2.2.3
 It is likely that you will not want Rubygems to generate local documentation for each gem that you install, as this process can be lengthy. To disable this, run this command:
 
-    echo "gem: --no-document" > ~/.gemrc
+ 
 
 You will also want to install the bundler gem, to manage your application dependencies:
 
@@ -42,7 +42,11 @@ You will also want to install the bundler gem, to manage your application depend
 
 **gem install rake bundler**
 
-Step 4 - Install local dependencies (DO NOT RUN AS ROOT)
+Step 4 - 
+cp .env.example .env
+rake secret
+
+Install local dependencies (DO NOT RUN AS ROOT)
 
 As mentioned, bundler helps to manage dependencies. Verify you are in the cloned huginn directory. Run bundle to install Huginn's dependencies.
 
